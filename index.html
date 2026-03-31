@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Student Feedback Form</h2>
+
+<form id="feedbackForm" onsubmit="return validateForm()">
+
+    <label>Student Name:</label>
+    <input type="text" id="name"><br><br>
+
+    <label>Email ID:</label>
+    <input type="text" id="email"><br><br>
+
+    <label>Mobile Number:</label>
+    <input type="text" id="mobile"><br><br>
+
+    <label>Department:</label>
+    <select id="department">
+        <option value="">Select</option>
+        <option>Computer</option>
+        <option>IT</option>
+        <option>Mechanical</option>
+    </select><br><br>
+
+    <label for="gender">Gender:</label>
+    <select id="gender" name="gender">
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+    </select>
+
+    <label>Feedback:</label><br>
+    <textarea id="feedback"></textarea><br><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+
+</form>
+
+</body>
+</html>
